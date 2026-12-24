@@ -1,0 +1,307 @@
+{
+  "schema": "PYS-MALI-1",
+  "updatedAt": "2026-12-25",
+  "note": "Değerler resmî kaynaklardan doğrulanmıştır; her değerin yanında dayanağı yazılıdır.",
+  "periods": {
+    "2025-H1": {
+      "memurKatsayi": {
+        "v": 1.012556,
+        "src": "Hazine ve Maliye Bakanlığı Mali ve Sosyal Haklar Genelgesi Ocak 2025"
+      },
+      "tabanKatsayi": {
+        "v": 15.848415,
+        "src": "Hazine ve Maliye Bakanlığı Mali ve Sosyal Haklar Genelgesi Ocak 2025"
+      },
+      "asgariBrut": {
+        "v": 26005.5,
+        "src": "Asgari Ücret Tespit Komisyonu Kararı, 2025"
+      },
+      "gundelik14": {
+        "v": 610,
+        "src": "2025 Yılı Merkezi Yönetim Bütçe Kanunu H cetveli"
+      },
+      "gundelik515": {
+        "v": 600,
+        "src": "2025 Yılı Merkezi Yönetim Bütçe Kanunu H cetveli"
+      },
+      "gundelik3600": {
+        "v": 635,
+        "src": "2025 Yılı Merkezi Yönetim Bütçe Kanunu H cetveli"
+      },
+      "damgaOrani": {
+        "v": 0.759,
+        "src": "488 s. Damga Vergisi Kanunu (I) sayılı tablo IV-1-b: binde 7,59"
+      },
+      "sgkIsciUzun": {
+        "v": 9,
+        "src": "5510 s. Kanun m.81: malullük, yaşlılık ve ölüm sigortası sigortalı hissesi %9"
+      },
+      "sgkIsciGss": {
+        "v": 5,
+        "src": "5510 s. Kanun m.81: genel sağlık sigortası sigortalı hissesi %5"
+      },
+      "sgkIsverenGss": {
+        "v": 7.5,
+        "src": "5510 s. Kanun m.81: genel sağlık sigortası işveren hissesi %7,5"
+      },
+      "araziMuh": {
+        "v": 3.6,
+        "src": "7. Dönem Kamu Görevlileri Hakem Kurulu Kararı m.53"
+      },
+      "araziTek": {
+        "v": 2.4,
+        "src": "7. Dönem Kamu Görevlileri Hakem Kurulu Kararı m.53"
+      },
+      "araziTkn": {
+        "v": 1.4,
+        "src": "7. Dönem Kamu Görevlileri Hakem Kurulu Kararı m.53"
+      },
+      "kidemTavan": {
+        "v": 46655.43,
+        "src": "En yüksek Devlet memuru emeklilik ikramiyesi; ilgili dönem katsayılarından"
+      }
+    },
+    "2025-H2": {
+      "memurKatsayi": {
+        "v": 1.170211,
+        "src": "Hazine ve Maliye Bakanlığı Mali ve Sosyal Haklar Genelgesi (Sıra No 5) 07.07.2025"
+      },
+      "tabanKatsayi": {
+        "v": 18.316014,
+        "src": "Hazine ve Maliye Bakanlığı Mali ve Sosyal Haklar Genelgesi (Sıra No 5) 07.07.2025"
+      },
+      "asgariBrut": {
+        "v": 26005.5,
+        "src": "Asgari Ücret Tespit Komisyonu Kararı, 2025"
+      },
+      "gundelik14": {
+        "v": 610,
+        "src": "2025 Yılı Merkezi Yönetim Bütçe Kanunu H cetveli"
+      },
+      "gundelik515": {
+        "v": 600,
+        "src": "2025 Yılı Merkezi Yönetim Bütçe Kanunu H cetveli"
+      },
+      "gundelik3600": {
+        "v": 635,
+        "src": "2025 Yılı Merkezi Yönetim Bütçe Kanunu H cetveli"
+      },
+      "damgaOrani": {
+        "v": 0.759,
+        "src": "488 s. Damga Vergisi Kanunu (I) sayılı tablo IV-1-b: binde 7,59"
+      },
+      "sgkIsciUzun": {
+        "v": 9,
+        "src": "5510 s. Kanun m.81: malullük, yaşlılık ve ölüm sigortası sigortalı hissesi %9"
+      },
+      "sgkIsciGss": {
+        "v": 5,
+        "src": "5510 s. Kanun m.81: genel sağlık sigortası sigortalı hissesi %5"
+      },
+      "sgkIsverenGss": {
+        "v": 7.5,
+        "src": "5510 s. Kanun m.81: genel sağlık sigortası işveren hissesi %7,5"
+      },
+      "araziMuh": {
+        "v": 3.6,
+        "src": "7. Dönem Kamu Görevlileri Hakem Kurulu Kararı m.53"
+      },
+      "araziTek": {
+        "v": 2.4,
+        "src": "7. Dönem Kamu Görevlileri Hakem Kurulu Kararı m.53"
+      },
+      "araziTkn": {
+        "v": 1.4,
+        "src": "7. Dönem Kamu Görevlileri Hakem Kurulu Kararı m.53"
+      },
+      "kidemTavan": {
+        "v": 53919.68,
+        "src": "En yüksek Devlet memuru emeklilik ikramiyesi; ilgili dönem katsayılarından"
+      }
+    },
+    "2026-H1": {
+      "memurKatsayi": {
+        "v": 1.387871,
+        "src": "Hazine ve Maliye Bakanlığı Mali ve Sosyal Haklar Genelgesi Ocak 2026"
+      },
+      "tabanKatsayi": {
+        "v": 22.722793,
+        "src": "Hazine ve Maliye Bakanlığı Mali ve Sosyal Haklar Genelgesi Ocak 2026"
+      },
+      "asgariBrut": {
+        "v": 33030,
+        "src": "Asgari Ücret Tespit Komisyonu Kararı, 23.12.2025"
+      },
+      "gundelik14": {
+        "v": 860,
+        "src": "7567 s. 2026 Yılı Merkezi Yönetim Bütçe Kanunu H cetveli (RG 31.12.2025/33124 Mük.)"
+      },
+      "gundelik515": {
+        "v": 850,
+        "src": "7567 s. 2026 Yılı Merkezi Yönetim Bütçe Kanunu H cetveli"
+      },
+      "gundelik3600": {
+        "v": 870,
+        "src": "7567 s. 2026 Yılı Merkezi Yönetim Bütçe Kanunu H cetveli"
+      },
+      "damgaOrani": {
+        "v": 0.759,
+        "src": "488 s. Damga Vergisi Kanunu (I) sayılı tablo IV-1-b: binde 7,59"
+      },
+      "sgkIsciUzun": {
+        "v": 9,
+        "src": "5510 s. Kanun m.81: malullük, yaşlılık ve ölüm sigortası sigortalı hissesi %9"
+      },
+      "sgkIsciGss": {
+        "v": 5,
+        "src": "5510 s. Kanun m.81: genel sağlık sigortası sigortalı hissesi %5"
+      },
+      "sgkIsverenGss": {
+        "v": 7.5,
+        "src": "5510 s. Kanun m.81: genel sağlık sigortası işveren hissesi %7,5"
+      },
+      "araziMuh": {
+        "v": 4,
+        "src": "8. Dönem Toplu Sözleşme (2026–2027), teknik personelin ek özel hizmet tazminatı"
+      },
+      "araziTek": {
+        "v": 2.7,
+        "src": "8. Dönem Toplu Sözleşme (2026–2027), teknik personelin ek özel hizmet tazminatı"
+      },
+      "araziTkn": {
+        "v": 1.6,
+        "src": "8. Dönem Toplu Sözleşme (2026–2027), teknik personelin ek özel hizmet tazminatı"
+      },
+      "kidemTavan": {
+        "v": 64948.77,
+        "src": "En yüksek Devlet memuru emeklilik ikramiyesi; ilgili dönem katsayılarından"
+      }
+    },
+    "2026-H2": {
+      "memurKatsayi": {
+        "v": 1.575512,
+        "src": "Hazine ve Maliye Bakanlığı Mali ve Sosyal Haklar Genelgesi Temmuz 2026"
+      },
+      "tabanKatsayi": {
+        "v": 25.794915,
+        "src": "Hazine ve Maliye Bakanlığı Mali ve Sosyal Haklar Genelgesi Temmuz 2026"
+      },
+      "asgariBrut": {
+        "v": 33030,
+        "src": "Asgari Ücret Tespit Komisyonu Kararı, 23.12.2025"
+      },
+      "gundelik14": {
+        "v": 860,
+        "src": "7567 s. 2026 Yılı Merkezi Yönetim Bütçe Kanunu H cetveli"
+      },
+      "gundelik515": {
+        "v": 850,
+        "src": "7567 s. 2026 Yılı Merkezi Yönetim Bütçe Kanunu H cetveli"
+      },
+      "gundelik3600": {
+        "v": 870,
+        "src": "7567 s. 2026 Yılı Merkezi Yönetim Bütçe Kanunu H cetveli"
+      },
+      "damgaOrani": {
+        "v": 0.759,
+        "src": "488 s. Damga Vergisi Kanunu (I) sayılı tablo IV-1-b: binde 7,59"
+      },
+      "sgkIsciUzun": {
+        "v": 9,
+        "src": "5510 s. Kanun m.81: malullük, yaşlılık ve ölüm sigortası sigortalı hissesi %9"
+      },
+      "sgkIsciGss": {
+        "v": 5,
+        "src": "5510 s. Kanun m.81: genel sağlık sigortası sigortalı hissesi %5"
+      },
+      "sgkIsverenGss": {
+        "v": 7.5,
+        "src": "5510 s. Kanun m.81: genel sağlık sigortası işveren hissesi %7,5"
+      },
+      "araziMuh": {
+        "v": 4,
+        "src": "8. Dönem Toplu Sözleşme (2026–2027), teknik personelin ek özel hizmet tazminatı"
+      },
+      "araziTek": {
+        "v": 2.7,
+        "src": "8. Dönem Toplu Sözleşme (2026–2027), teknik personelin ek özel hizmet tazminatı"
+      },
+      "araziTkn": {
+        "v": 1.6,
+        "src": "8. Dönem Toplu Sözleşme (2026–2027), teknik personelin ek özel hizmet tazminatı"
+      },
+      "kidemTavan": {
+        "v": 73729.87,
+        "src": "En yüksek Devlet memuru emeklilik ikramiyesi; ilgili dönem katsayılarından"
+      }
+    },
+    "2027-H1": {
+      "asgariBrut": {
+        "v": 42966,
+        "src": "Asgari Ücret Tespit Komisyonu Kararı, 22.12.2026"
+      },
+      "damgaOrani": {
+        "v": 0.759,
+        "src": "488 s. Damga Vergisi Kanunu (I) sayılı tablo IV-1-b: binde 7,59"
+      },
+      "sgkIsciUzun": {
+        "v": 9,
+        "src": "5510 s. Kanun m.81: malullük, yaşlılık ve ölüm sigortası sigortalı hissesi %9"
+      },
+      "sgkIsciGss": {
+        "v": 5,
+        "src": "5510 s. Kanun m.81: genel sağlık sigortası sigortalı hissesi %5"
+      },
+      "sgkIsverenGss": {
+        "v": 7.5,
+        "src": "5510 s. Kanun m.81: genel sağlık sigortası işveren hissesi %7,5"
+      },
+      "araziMuh": {
+        "v": 4,
+        "src": "8. Dönem Toplu Sözleşme (2026–2027), teknik personelin ek özel hizmet tazminatı"
+      },
+      "araziTek": {
+        "v": 2.7,
+        "src": "8. Dönem Toplu Sözleşme (2026–2027), teknik personelin ek özel hizmet tazminatı"
+      },
+      "araziTkn": {
+        "v": 1.6,
+        "src": "8. Dönem Toplu Sözleşme (2026–2027), teknik personelin ek özel hizmet tazminatı"
+      }
+    },
+    "2027-H2": {
+      "asgariBrut": {
+        "v": 42966,
+        "src": "Asgari Ücret Tespit Komisyonu Kararı, 22.12.2026"
+      },
+      "damgaOrani": {
+        "v": 0.759,
+        "src": "488 s. Damga Vergisi Kanunu (I) sayılı tablo IV-1-b: binde 7,59"
+      },
+      "sgkIsciUzun": {
+        "v": 9,
+        "src": "5510 s. Kanun m.81: malullük, yaşlılık ve ölüm sigortası sigortalı hissesi %9"
+      },
+      "sgkIsciGss": {
+        "v": 5,
+        "src": "5510 s. Kanun m.81: genel sağlık sigortası sigortalı hissesi %5"
+      },
+      "sgkIsverenGss": {
+        "v": 7.5,
+        "src": "5510 s. Kanun m.81: genel sağlık sigortası işveren hissesi %7,5"
+      },
+      "araziMuh": {
+        "v": 4,
+        "src": "8. Dönem Toplu Sözleşme (2026–2027), teknik personelin ek özel hizmet tazminatı"
+      },
+      "araziTek": {
+        "v": 2.7,
+        "src": "8. Dönem Toplu Sözleşme (2026–2027), teknik personelin ek özel hizmet tazminatı"
+      },
+      "araziTkn": {
+        "v": 1.6,
+        "src": "8. Dönem Toplu Sözleşme (2026–2027), teknik personelin ek özel hizmet tazminatı"
+      }
+    }
+  }
+}
